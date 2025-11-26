@@ -1,0 +1,124 @@
+/* ================================ */
+/* 1. Selectors & Basic Properties - Hero Section */
+/* ================================ */
+
+/* Universal Selector */
+
+* {
+    padding: 0;
+    margin: 0;
+    /* 
+    Browsers have default css hence its good practise to reset them
+    using the universal selector
+    */
+}
+
+/* 
+Elememt Selector
+  .Uses html tags to select elements to style 
+*/
+
+body{
+    font-family: "Poppins", Times, serif;
+    background-color: #f7f7f7;  
+    color: #333 ;
+    /* we dont use straight white since its abit jarring or harsh to the eye */
+}
+
+/* 
+Class Selector
+ targets specific elements in the html file
+*/
+.hero {
+    padding: 100px;
+}
+
+.hero__title{
+    color: black;
+}
+.hero__description {
+    color: #81da76;
+} 
+
+/*
+ID selector
+ -can only be used once- targets one element
+*/
+#hero__highlight{
+    color: #dbfbe0;
+}
+
+/* ================================ */
+/* 2. Fonts - Features Section */
+/* ================================ */
+
+.feature {
+    padding: 100px;
+     /* 
+     --this has  Parent rltion with the class feature__container
+     --The children inherit the styles of the parent      
+     */
+}
+.feature__item{
+    padding: 30px 0;
+}
+
+.feature__title{
+    font-size: 2rem; 
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #23c93c;
+    margin-bottom: 10px;
+}
+.feature__title--selected{
+    text-decoration: underline;
+}
+
+.feature__description{
+    /* text-align: center; */
+    /* letter-spacing: 0.5rem; */
+}
+/* ================================ */
+/* 3. Colors - Call to Action Section */
+/* ================================ */
+.cta{
+    padding: 100px;
+    background-color:  #5bb471; 
+    color: #fff;
+    text-align: center;
+}
+
+.cta__description{
+    padding: 15px 0;
+    color: #dbdbdb;
+}
+
+button {
+    color: none;
+    border: none;
+}
+
+.cta__button {
+    padding: 10px 20px;
+}
+/* ============================= */
+/* 4. Box Model Video Section */
+/* =============================== */
+
+
+
+/* ================================ */
+/* 5. Flex - Programs Section */
+/* ================================ */
+
+/* ================================ */
+/* 6. HTML Elements & Images - Form Section */
+/* ================================ */
+
+/* ================================ */
+/* 8. Images and Final Styling */
+/* ================================ */
+
+/* ================================ */
+/* 9. Navbar and Footer Section */
+/* ================================ */
