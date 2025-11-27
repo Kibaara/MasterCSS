@@ -38,7 +38,6 @@
             styles.
           </p>
         </div>
-      </div>
          <div class="feature__item">
           <h2 class="feature__title">Streamlined Communication Tools</h2>
           <p class="feature__description">
@@ -53,6 +52,14 @@
             allows educators to create personalized learning paths. 
           </p>
         </div>
+      </div>
+        <div class="feature__image-container">
+          <img
+          class="feature__image"
+          src="images/features.jpg"
+          alt="Feature Image"
+          />
+        </div>
     </section> 
     
     <!--3. Colors - Call to Action Section  -->
@@ -65,5 +72,104 @@
       </p>
       <button class="cta__button cta__buton--primary">Learn More</button>
     </section>
+
+    <!-- 4. Box Model - Video Section -->
+    <section class="video">
+      <h3 class="video__title">Grow Your Child's Future</h3>
+      <p class="video__description">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         Possimus praesentium quam nemo asperiores ab eum dolorem! Possimus nihil rem veritatis
+         voluptatem voluptate cumque nemo modi id. Deleniti laborum repellat itaque!
+      </p>
+      <div class="video__controls">
+        <button class="video__button video__button--primary">
+          <i class="fas fa-book"></i> Learn More
+        </button>
+        <button class="video__button video__button--secondary">
+          <i class="fas fa-play-circle"></i> Watch Video
+        </button>
+      </div>
+      <div class="video__container"></div>
+    </section>
+
+    <!-- 5. Flex - Programs Section -->
+     <section class="programs">
+      <h2>
+        Explore Our State of the Art Facilities and Enriching Learning 
+        Experience
+      </h2>
+      <div class="programs__cards">
+        <div class="program__card">
+          <img class="program__card-img" src="images/program1.jpg" alt="Learning Activites"/>
+          <h3>
+            Engaging Extracurricular Activities for Holistic Student Development
+          </h3>
+          <p class="program__card-description">
+            Our School offers modern facilities designed to enhance learning experience
+          </p>
+          <button class="programs__button">Learn More</button>
+        </div>
+        <div class="program__card">
+          <img class="programs__card-img" src="images/program2.jpg" alt="Academic Programs"/>
+          <h3>
+            Diverse Academic Programs Tailored to Student Interests and Goals
+          </h3>
+          <p class="program__card-description">
+            We provide a wide range of academic programs to cater to every student
+          </p>
+          <button class="programs__button">Learn More</button>
+        </div>
+        <div class="program__card">
+          <img class="program__card-img" src="images/program3.jpg" alt="Learning Activites"/>
+          <h3>
+            Dedicated Staff Committed to Student Success and Growth
+          </h3>
+          <p class="program__card-description">
+            Our experienced educators are passionate about nurturing each student's potential
+          </p>
+          <button class="programs__button">Learn More</button>
+        </div>
+      </div>
+     </section>
+
+     <!-- 6.HTML Elements & IMages - Form Section -->
+     <section class="element">
+        <div class="element__left">
+          <img class="element__placeholder" src="images/formimage.jpg"alt="From Image"/>
+        </div>
+        <div class="element__right">
+          <h2>Sign Up Today Now!</h2>
+          <p class="element__subtitle">
+            Fill out the form below to sign up for our newsletter and
+            recent updates
+          </p>
+          <form class="element__form">
+            <h3>Your Interests:</h3>
+            <ul class="element__list">
+              <li class="element__list-item">Web Development</li>
+              <li class="element__list-item">UI UX Design</li>
+              <li class="element__list-item">Digital Marketing</li>
+            </ul>
+
+            <div class="element__form-group">
+              <label for="username">Username:</label>
+              <input type="text" id="username" placeholder="Enter Username"/>
+            </div>
+
+            <div class="element__form-group">
+              <label for="course">Select Course:</label>
+              <select id="course">
+                <option value="">Choose a course</option>
+                <option value="html">HTML & CSS</option>
+                <option value="js">Javascript</option>
+                <option value="react">React</option>
+              </select>
+            </div>
+
+            <button type="submit" class="element__button">Submit Form</button>
+
+          </form>
+        </div>
+     </section>
   </body>
 </html>
